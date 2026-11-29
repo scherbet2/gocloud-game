@@ -1,0 +1,1 @@
+window.GO_CLOUD_SCORE_URL = "https://gocloud-scoreboard.artem-shcher-7666.chatgpt.site/scores";
